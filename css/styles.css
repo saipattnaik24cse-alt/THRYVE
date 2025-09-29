@@ -1,0 +1,92 @@
+
+:root{
+  --bg:#ffffff;
+  --text:#1a1f2a;
+  --muted:#5f6b7a;
+  --primary:#2563eb;
+  --pill1:#ffe9ec;
+  --pill2:#eaf2ff;
+  --pill3:#e8f7ea;
+  --pill4:#fff3df;
+  --card:#f8fafc;
+  --ring:#e9eef5;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:48px 24px}
+
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--primary);color:#fff;padding:14px 22px;border-radius:12px;font-weight:600;box-shadow:0 6px 20px rgba(37,99,235,.25);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.secondary{background:#eef2ff;color:#1e2a5a;box-shadow:none}
+
+.badges{display:flex;gap:14px;flex-wrap:wrap;margin:22px 0 30px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:999px;font-weight:600}
+.pill hr{width:6px;height:6px;border:none;border-radius:999px;background:#94a3b8}
+.pill.heart{background:var(--pill1);color:#b4233b}
+.pill.activity{background:var(--pill2);color:#234aa1}
+.pill.goal{background:var(--pill3);color:#1f7a39}
+.pill.achieve{background:var(--pill4);color:#a05a00}
+
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+.hero h1{font-size:90px;letter-spacing:2px;margin:0 0 12px}
+.hero h2{font-weight:500;color:var(--muted);margin:0 0 26px;font-size:36px}
+.hero p{color:#3b4656;line-height:1.7;max-width:640px}
+.figure{background:#f5f7fb;border:1px solid var(--ring);border-radius:26px;padding:24px;display:flex;align-items:center;justify-content:center}
+.figure img{width:100%;max-width:520px;filter:drop-shadow(0 20px 60px rgba(0,0,0,.08))}
+
+.cta{display:flex;gap:16px;margin-top:26px}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.stat{text-align:center}
+.stat .num{font-size:46px;font-weight:800;letter-spacing:1px}
+.stat .lbl{color:var(--muted);margin-top:6px}
+
+/* topbar */
+.topbar{height:56px;border-bottom:1px solid var(--ring);display:flex;align-items:center;gap:14px;padding:0 20px;position:sticky;top:0;background:#fff;z-index:10}
+.topbar .brand{font-weight:800;letter-spacing:1px}
+.topbar nav{margin-left:auto;display:flex;gap:18px}
+.topbar a{color:#4b5563}
+.topbar a.active{color:var(--primary);font-weight:700}
+
+/* Dashboard */
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid var(--ring);border-radius:16px;padding:16px}
+.card h4{margin:0 0 10px;font-size:14px;color:#667085;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mini .box{background:#fff;border:1px solid var(--ring);border-radius:14px;padding:14px}
+.kpi{font-size:28px;font-weight:800;margin:6px 0 4px}
+.progress{height:6px;background:#eef2f7;border-radius:999px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--primary)}
+
+/* Right list */
+.list{display:flex;flex-direction:column;gap:12px}
+.item{display:flex;align-items:center;justify-content:space-between;background:#fbfdff;border:1px solid var(--ring);padding:10px 12px;border-radius:12px}
+.tag{font-size:12px;background:#eef2ff;color:#273a9a;padding:4px 8px;border-radius:999px;font-weight:700}
+
+/* Charts */
+.chart{height:180px;background:linear-gradient(180deg,#f8fbff,transparent);border:1px dashed #d7dfeb;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#94a3b8;font-weight:600}
+
+.footer-space{height:30px}
+
+/* Recovery  */
+.two{display:grid;grid-template-columns:1.3fr .7fr;gap:18px}
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:18px}
+.donut{height:220px;}
+  /* background:conic-gradient(#9f9bec 0 45%, #86e9aa 45% 70%, #ecb85e 70% 90%, #e5e7eb 90% 100%);border-radius:16px;border:1px dashed #d7dfeb;display:flex;align-items:center;justify-content:center;color:#334155;font-weight:700} */
+
+
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.small{font-size:12px;color:#64748b}
+
+/* Responsive */
+@media (max-width: 980px){
+  .hero{grid-template-columns:1fr}
+  .hero h1{font-size:64px}
+  .grid,.two{grid-template-columns:1fr}
+  .kpi-row{grid-template-columns:repeat(2,1fr)}
+  .mini{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+

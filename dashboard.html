@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">THRYVE</div>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="recovery.html">Recovery</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2 class="small">Friday, September 12, 2025</h2>
+    <div class="mini" style="margin:14px 0 18px">
+      <div class="box">
+        <div class="small">Steps</div>
+        <div class="kpi">8,247</div>
+        <div class="progress"><span style="width:82%"></span></div>
+      </div>
+      <div class="box">
+        <div class="small">Calories</div>
+        <div class="kpi">524 kcal</div>
+        <div class="progress"><span style="width:66%"></span></div>
+      </div>
+      <div class="box">
+        <div class="small">Heart Rate</div>
+        <div class="kpi">72 bpm</div>
+        <div class="progress"><span style="width:45%"></span></div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="col">
+        <div class="card">
+          <h4>Activity Goal</h4>
+          <div class="chart"><canvas id="goalRing"></canvas></div>
+        </div>
+        <div class="row" style="margin-top:18px">
+          <div class="card" style="flex:1">
+            <h4>Weekly Steps</h4>
+            <div class="chart"><canvas id="weeklySteps"></canvas></div>
+          </div>
+          <div class="card" style="flex:1">
+            <h4>Heart Rate Today</h4>
+            <div class="chart"><canvas id="hrToday"></canvas></div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Weekly Stress Analysis</h4>
+          <div class="chart"><canvas id="stressCombo"></canvas></div>
+        </div>
+        <div class="row" style="margin-top:18px">
+          <div class="card" style="flex:1">
+            <h4>Recent Workouts</h4>
+            <div class="list">
+              <div class="item"><span>🏃‍♂️ Morning Run • 32 min • 287 cal</span><span class="tag">Today 7:10 AM</span></div>
+              <div class="item"><span🧘>🧘 Evening Yoga • 45 min • 156 cal</span><span class="tag">Yesterday 6:00 PM</span></div>
+            </div>
+          </div>
+          <div class="card" style="flex:1">
+            <h4>This Week</h4>
+            <div class="list">
+              <div class="item"><span>Total Steps</span><b>72,700</b></div>
+              <div class="item"><span>Active Minutes</span><b>247 min</b></div>
+              <div class="item"><span>Calories Burned</span><b>3,420 kcal</b></div>
+              <div class="item"><span>Avg Stress Level</span><b>25%</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="col">
+        <div class="card">
+          <h4>Today's Workout Recommendation</h4>
+          <div class="item" style="align-items:flex-start">
+            <div>
+              <div style="font-weight:800">⚡ Moderate Activity</div>
+              <div class="small">Good recovery with some fatigue - perfect for steady-state training</div>
+            </div>
+            <span class="tag">Ready</span>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Recommended Workouts</h4>
+          <div class="list">
+            <div class="item"><span>🏃 Moderate Cardio</span><span class="tag">Medium</span></div>
+            <div class="item"><span>🏋️ Strength Training</span><span class="tag">Medium</span></div>
+            <div class="item"><span>🏊 Swimming</span><span class="tag">Medium</span></div>
+            <div class="item"><span>🚴 Cycling</span><span class="tag">Medium</span></div>
+          </div>
+          <div class="row" style="margin-top:12px">
+            <a class="btn" href="#">Start Workout</a>
+            <a class="btn secondary" href="#">View All Options</a>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Quick Start</h4>
+          <div class="row">
+            <a class="btn secondary" href="#">Running</a>
+            <a class="btn secondary" href="#">Cycling</a>
+            <a class="btn secondary" href="#">Yoga</a>
+            <a class="btn secondary" href="#">Swimming</a>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Recent Achievements</h4>
+          <div class="list">
+            <div class="item"><span>🏅 10K Steps Streak • 5 days in a row</span><span class="tag">New</span></div>
+            <div class="item"><span>🎯 Weekly Goal • Completed this week</span><span class="tag">Great</span></div>
+            <div class="item"><span>💓 Heart Health • Excellent this month</span><span class="tag">A+</span></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

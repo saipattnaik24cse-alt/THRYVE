@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recovery & Sleep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">THRYVE</div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="recovery.html">Recovery</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="kpi-row">
+      <div class="box">
+        <div class="small">Recovery Score</div>
+        <div class="kpi">78%</div>
+        <div class="progress"><span style="width:78%"></span></div>
+      </div>
+      <div class="box">
+        <div class="small">Sleep Quality</div>
+        <div class="kpi">85%</div>
+        <div class="progress"><span style="width:85%"></span></div>
+      </div>
+      <div class="box">
+        <div class="small">Resting HR</div>
+        <div class="kpi">58 bpm</div>
+        <div class="progress"><span style="width:58%"></span></div>
+      </div>
+      <div class="box">
+        <div class="small">HRV</div>
+        <div class="kpi">42 ms</div>
+        <div class="progress"><span style="width:42%"></span></div>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="col">
+        <div class="card">
+          <h4>Last Night's Sleep Cycles</h4>
+          <div class="donut"><canvas id="sleepDonut"></canvas></div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Weekly Workout Strain vs Recovery</h4>
+          <div class="chart"><canvas id="strainVsRecovery"></canvas></div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Recovery Timeline Today</h4>
+          <div class="chart"><canvas id="recoveryTimeline"></canvas></div>
+        </div>
+      </div>
+      <aside class="col">
+        <div class="card">
+          <h4>Recovery Recommendations</h4>
+          <div class="list">
+            <div class="item"><span>✅ Optimal Recovery — Perfect time for high-intensity workouts.</span></div>
+            <div class="item"><span>💤 Sleep Quality — Maintain your bedtime routine.</span></div>
+            <div class="item"><span>📈 HRV Trend — Upward. Great cardiovascular recovery.</span></div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>HRV Trend (7 days)</h4>
+          <div class="chart"><canvas id="hrvTrend"></canvas></div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Estimated Recovery Time</h4>
+          <div class="kpi" style="color:#16a34a">12h</div>
+          <div class="small">Until fully recovered</div>
+          <div class="list" style="margin-top:12px">
+            <div class="item"><span>Light activity</span><span class="tag">Ready</span></div>
+            <div class="item"><span>Moderate workout</span><span class="tag">6h</span></div>
+            <div class="item"><span>High intensity</span><span class="tag">12h</span></div>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h4>Sleep Schedule</h4>
+          <div class="list">
+            <div class="item"><span>Bedtime</span><b>10:30 PM</b></div>
+            <div class="item"><span>Wake up</span><b>6:00 AM</b></div>
+            <div class="item"><span>Sleep debt</span><b>-15 min</b></div>
+            <div class="item"><span>Consistency</span><b>92%</b></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

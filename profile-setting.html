@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Settings</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h2>Profile Settings</h2>
+    <a href="index.html" class="btn">← Back to Home</a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h3>Personal Information</h3>
+      <label>Full Name:</label>
+      <input type="text" id="name" placeholder="Enter name">
+
+      <label>Email:</label>
+      <input type="email" id="email" placeholder="Enter email">
+
+      <label>Age:</label>
+      <input type="number" id="age" placeholder="Enter age">
+
+      <button id="saveProfile">Update Profile</button>
+    </section>
+
+    <section class="card">
+      <h3>Progress</h3>
+      <p id="progressText">Progress: 0%</p>
+      <button id="increaseProgress">Increase Progress</button>
+    </section>
+  </main>
+
+  <script src="js/profile.js"></script>
+</body>
+</html>

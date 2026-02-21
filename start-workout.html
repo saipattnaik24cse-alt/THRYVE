@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Start Workout</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/start_workout.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <div>
+        <div class="breadcrumb"><a href="dashboard.html">Dashboard</a> / Start Workout</div>
+        <h1 class="title">Start Workout</h1>
+      </div>
+      <div class="btn-bar">
+        <a href="dashboard.html" class="btn secondary">← Back to Dashboard</a>
+      </div>
+    </div>
+
+    <div class="card" id="recBanner" style="display:none;">
+      <div class="section-title">
+        <div>
+          <div class="h6">TODAY'S WORKOUT RECOMMENDATION</div>
+          <div style="font-weight:700; display:flex; align-items:center; gap:8px;">
+            <span id="recTitle">Moderate Activity</span>
+            <span class="chip" id="recIntensity">Ready</span>
+          </div>
+          <div class="muted" id="recDesc">Good recovery with some fatigue – perfect for steady-state training.</div>
+        </div>
+        <span class="pill">Ready</span>
+      </div>
+    </div>
+
+    <div class="row">
+      <div>
+        <div class="card">
+          <div class="section-title" style="margin-bottom:6px;">
+            <div>
+              <div class="h6">WORKOUT</div>
+              <div style="font-size:20px; font-weight:700;">
+                <span id="workoutName">Running</span>
+                <span class="badge" id="workoutLevel" style="margin-left:8px;">Medium</span>
+              </div>
+              <div class="muted" id="workoutSubtitle">Structured plan for today</div>
+            </div>
+            <div class="muted"><span id="estTime">—</span> • <span id="estCalories">—</span> kcal</div>
+          </div>
+          <ul class="list" id="stepsList"></ul>
+        </div>
+
+        <div class="card">
+          <div class="section-title">
+            <div class="h6">TIMER</div>
+            <div class="muted"><span id="currentStepName">—</span></div>
+          </div>
+          <div class="timer" id="timer">00:00</div>
+          <div class="btn-bar" style="margin-top:12px;">
+            <button class="btn" id="btnStart">Start</button>
+            <button class="btn secondary" id="btnPause" disabled>Pause</button>
+            <button class="btn secondary" id="btnSkip" disabled>Skip Step</button>
+            <button class="btn secondary" id="btnReset">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <div class="h6">QUICK START</div>
+          <div class="btn-bar" style="margin-top:8px;">
+            <a class="btn secondary" href="start-workout.html?w=Running">Running</a>
+            <a class="btn secondary" href="start-workout.html?w=Cycling">Cycling</a>
+            <a class="btn secondary" href="start-workout.html?w=Swimming">Swimming</a>
+            <a class="btn secondary" href="start-workout.html?w=Yoga">Yoga</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="h6">NOTES</div>
+          <textarea id="notes" rows="8" placeholder="How are you feeling today? Any constraints?"></textarea>
+          <div class="btn-bar" style="margin-top:10px;">
+            <button class="btn secondary" id="saveNotes">Save Note</button>
+          </div>
+          <div class="muted" id="notesSaved" style="display:none; margin-top:6px;">Saved ✓</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/start_workout.js" defer></script>
+</body>
+</html>

@@ -13,11 +13,21 @@
 <body>
   <header class="topbar">
     <div class="brand">THRYVE</div>
-    <nav>
+    <!-- <nav>
       <a href="dashboard.html">Dashboard</a>
       <a class="active" href="recovery.html">Recovery</a>
       <a href="index.html">Home</a>
-    </nav>
+    </nav> -->
+     <nav style="display: flex; align-items: center; gap: 20px; justify-content: flex-end; padding: 15px 40px;">
+  <a href="dashboard.html" style="text-decoration: none; color: #000; font-weight: 500;">Dashboard</a>
+  <a href="recovery.html" style="text-decoration: none; color: #000; font-weight: 500;">Recovery</a>
+  <a href="index.html" style="text-decoration: none; color: #000; font-weight: 500;">Home</a>
+  <button id="logoutBtn"
+          style="background-color: #ff4d4d; color: white; border: none; border-radius: 5px;
+                 padding: 6px 14px; cursor: pointer; font-weight: 500;">
+    Logout
+  </button>
+</nav>
   </header>
 
   <main class="container">

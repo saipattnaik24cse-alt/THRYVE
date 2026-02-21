@@ -1,7 +1,7 @@
 
 :root{
-  --bg:#ffffff;
-  --text:#1a1f2a;
+  --bg:#0B0B0B;
+  --text:#8422a4;
   --muted:#5f6b7a;
   --primary:#2563eb;
   --pill1:#ffe9ec;
@@ -90,3 +90,37 @@ a{color:inherit;text-decoration:none}
   .stats{grid-template-columns:repeat(3,1fr)}
 }
 
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  background-color: #f9f9f9;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background-color: #f0f0f0;
+}
+
+.btn {
+  background-color: #6c63ff;
+  color: rgb(246, 238, 238);
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+input, button {
+  margin: 8px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #d02a2a;
+}
